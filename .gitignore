@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+Dataset/Train/
+Dataset/Test/
+Dataset/Validation/
+
+.ipynb_checkpoints/

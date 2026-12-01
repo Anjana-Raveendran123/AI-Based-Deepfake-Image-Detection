@@ -1,0 +1,22 @@
+
+flowchart TD
+    A([START]) --> B[User Uploads Face Image]
+    B --> C[Image Preprocessing]
+    C --> D[Face Detection]
+    D --> E[Feature Extraction]
+    E --> F[Deep Learning Model - CNN]
+    F --> G[Image Classification]
+    G --> H{Is the Image Fake or Real?}
+
+    H -->|Real| I[Display REAL IMAGE]
+    H -->|Fake| J[Display FAKE IMAGE]
+
+    I --> K[Display Prediction and Confidence Score]
+    J --> K
+
+    K --> L([END])
+
+    style A fill:#d1e7ff,stroke:#2563eb
+    style L fill:#d1e7ff,stroke:#2563eb
+    style I fill:#d1fae5,stroke:#16a34a
+    style J fill:#fee2e2,stroke:#dc2626
